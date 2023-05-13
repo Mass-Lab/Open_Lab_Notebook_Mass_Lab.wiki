@@ -21,8 +21,8 @@ Our notebooks are written in markdown format. Here are some resources on how to 
 [Markdown reference sheet](https://wordpress.com/support/markdown-quick-reference/)
 You write a markdown file in a text editor application. Here are some options:
 
-[Atom](https://atom.io/)
-[BBEdit](https://www.barebones.com/support/bbedit/updates.html)
-[Visual Studio Code](https://code.visualstudio.com/)
-[Notepad++](https://notepad-plus-plus.org/)
-[MacDown](https://macdown.uranusjr.com/)
+[Atom](https://atom.io/)   
+[BBEdit](https://www.barebones.com/support/bbedit/updates.html)    
+[Visual Studio Code](https://code.visualstudio.com/)    
+[Notepad++](https://notepad-plus-plus.org/)    
+[MacDown](https://macdown.uranusjr.com/)    
