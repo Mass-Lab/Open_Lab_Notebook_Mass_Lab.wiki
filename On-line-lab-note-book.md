@@ -12,7 +12,7 @@ How to set up your online lab notebook
 
 [Forking and customizing notebook repository instructions](https://github.com/talimass/Talimass_Lab_Notebook_Mass_Lab/blob/master/_posts/Forking_Modifying.md)    
 [Making online notebook protocol](https://github.com/Putnam-Lab/Lab_Management/blob/master/Lab_Resources/Laboratory_Notebooks/Github-Notebook-Protocol.md)   
-[Template for writing a protocol in your notebook][(https://github.com/Putnam-Lab/Lab_Management/blob/master/Lab_Resources/Laboratory_Notebooks/Protocol-Post-Template.md](https://github.com/talimass/Talimass_Lab_Notebook_Mass_Lab/blob/master/_posts/Protocol%20Title-%20General%20for%20the%20Technique.md))   
+[Template for writing a protocol in your notebook](https://github.com/Putnam-Lab/Lab_Management/blob/master/Lab_Resources/Laboratory_Notebooks/Protocol-Post-Template.md](https://github.com/talimass/Talimass_Lab_Notebook_Mass_Lab/blob/master/_posts/Protocol%20Title-%20General%20for%20the%20Technique.md))   
 [Template for writing a sample processing post in your notebook](https://github.com/Putnam-Lab/Lab_Management/blob/master/Lab_Resources/Laboratory_Notebooks/Sample-Processing.md)   
 Our notebooks are written in markdown format. Here are some resources on how to write with markdown syntax:
 
