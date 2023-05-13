@@ -11,9 +11,8 @@ Credit: This notebook is built with Jekyll Now forked from Barry Clark https://g
 How to set up your online lab notebook
 
 [Forking and customizing notebook repository instructions](https://github.com/talimass/Talimass_Lab_Notebook_Mass_Lab/blob/master/_posts/Forking_Modifying.md)       
-[Making online notebook protocol] 
-(https://github.com/talimass/Talimass_Lab_Notebook_Mass_Lab/blob/master/_posts/%3Ccenter%3E%20Steps-.md)          
-[Template for writing a protocol in your notebook]   (https://github.com/talimass/Talimass_Lab_Notebook_Mass_Lab/blob/master/_posts/Protocol%20Title-%20General%20for%20the%20Technique.md)          
+[Making online notebook protocol] (https://github.com/talimass/Talimass_Lab_Notebook_Mass_Lab/blob/master/_posts/%3Ccenter%3E%20Steps-.md)                
+[Template for writing a protocol in your notebook] (https://github.com/talimass/Talimass_Lab_Notebook_Mass_Lab/blob/master/_posts/Protocol%20Title-%20General%20for%20the%20Technique.md)              
 [Template for writing a sample processing post in your notebook](https://github.com/talimass/Talimass_Lab_Notebook_Mass_Lab/blob/master/_posts/Specific%20Title%20Pertaining%20to%20Method%20and%20Samples%20Processed.md)       
 Our notebooks are written in markdown format. Here are some resources on how to write with markdown syntax:
 
