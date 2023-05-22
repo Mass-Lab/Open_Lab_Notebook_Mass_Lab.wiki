@@ -1,1 +1,0 @@
-Welcome to the Putnam Lab Management Wiki Set. Each page contains helpful information and links about important topics in our lab. Navigation is the panel on the right.
